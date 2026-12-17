@@ -44,8 +44,13 @@
 
 - [2026-11-06-review-four-topics](07-Review/2026-11-06-review-four-topics/README.md)
 
+### 08-ESP32 · ESP-IDF 开发板实验
+
+- [GPIO 点灯与闪烁](08-ESP32/01-GPIO-LED/README.md)
+- [UART 串口收发回环](08-ESP32/02-UART-Echo/README.md)
+
 ## 原始学习记录
 
 [重组前的 README](README-original.md) 保留了原始学习顺序、命令和注意事项，其中旧的相对路径应以本页分类索引为准。
 
-部分示例用于演示内存越界或未定义行为，请阅读专题 README 再运行。后续 STM32、ESP32、FreeRTOS 等内容将在实际完成实验后新增分类。
+部分示例用于演示内存越界或未定义行为，请阅读专题 README 再运行。ESP32 已新增基于学习过程整理的 GPIO 与 UART 示例（尚非完整工程）；后续 STM32、FreeRTOS 等内容将在实际完成实验后新增分类。
