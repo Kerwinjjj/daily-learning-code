@@ -46,11 +46,23 @@
 
 ### 08-ESP32 · ESP-IDF 开发板实验
 
-- [GPIO 点灯与闪烁](08-ESP32/01-GPIO-LED/README.md)
-- [UART 串口收发回环](08-ESP32/02-UART-Echo/README.md)
+- [GPIO 点灯与闪烁](08-ESP32/01-GPIO-LED/README.md)（已实际运行）
+- [UART 串口收发回环](08-ESP32/02-UART-Echo/README.md)（已实际验证）
+- [PWM 舵机控制](08-ESP32/03-PWM-Servo/README.md)（学习示例）
+- [GPTimer 定时器](08-ESP32/04-GPTimer/README.md)（学习示例）
+- [GPIO 外部中断](08-ESP32/05-GPIO-Interrupt/README.md)（学习示例）
+- [I2C 主机通信](08-ESP32/06-I2C/README.md)（未连接硬件验证）
+- [SPI 主机通信](08-ESP32/07-SPI/README.md)（未连接硬件验证）
+
+### 09-FreeRTOS · 实时操作系统
+
+- [任务创建与延时](09-FreeRTOS/01-Task-Basics/task_create_and_delay.c)
+- [Queue 生产者/消费者](09-FreeRTOS/02-Queue/queue_producer_consumer.c)
+- [二值信号量](09-FreeRTOS/03-Semaphore/binary_semaphore.c)
+- [Mutex 共享资源保护](09-FreeRTOS/04-Mutex/mutex_shared_resource.c)
 
 ## 原始学习记录
 
 [重组前的 README](README-original.md) 保留了原始学习顺序、命令和注意事项，其中旧的相对路径应以本页分类索引为准。
 
-部分示例用于演示内存越界或未定义行为，请阅读专题 README 再运行。ESP32 已新增基于学习过程整理的 GPIO 与 UART 示例（尚非完整工程）；后续 STM32、FreeRTOS 等内容将在实际完成实验后新增分类。
+部分示例用于演示内存越界或未定义行为，请阅读专题 README 再运行。ESP32 与 FreeRTOS 示例按学习状态区分：已运行验证、学习整理、尚未硬件验证。UART + Queue 综合项目目前仍处于暂停状态，不作为已完成项目展示。
