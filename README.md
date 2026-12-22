@@ -39,6 +39,7 @@
 
 - [2026-10-28-multi-file-module](06-Development-Tools/2026-10-28-multi-file-module/README.md)
 - [2026-11-03-build-stages-and-makefile](06-Development-Tools/2026-11-03-build-stages-and-makefile/README.md)
+- [2026-12-22-makefile-multi-file-sensor-project](06-Development-Tools/2026-12-22-makefile-multi-file-sensor-project/README.md)（已验证 make 编译；运行与 clean 待确认）
 
 ### 07-Review · 综合复习
 
