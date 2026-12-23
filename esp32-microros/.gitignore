@@ -1,0 +1,11 @@
+build/
+sdkconfig
+sdkconfig.old
+*.bak
+*.bin
+*.elf
+*.log
+__pycache__/
+test_motion
+test_motion.exe
+.env
