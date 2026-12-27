@@ -29,6 +29,7 @@
 
 - [2026-10-30-bitfield-and-packed-frame](04-Embedded-Fundamentals/2026-10-30-bitfield-and-packed-frame/README.md)
 - [2026-11-04-bitops-and-endian](04-Embedded-Fundamentals/2026-11-04-bitops-and-endian/README.md)
+- [2026-12-27-can-dma](04-Embedded-Fundamentals/2026-12-27-can-dma/README.md)（CAN 帧、过滤器与 DMA 数据搬运）
 
 ### 05-Linux · Linux 系统编程与调试
 
