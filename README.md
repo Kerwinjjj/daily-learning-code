@@ -36,6 +36,7 @@
 - [2026-11-30-linux-cmd-and-gdb](05-Linux/2026-11-30-linux-cmd-and-gdb/README.md)
 - [2026-12-21-process](05-Linux/2026-12-21-process/README.md)（fork 父子进程）
 - [2026-12-21-pthread](05-Linux/2026-12-21-pthread/README.md)（线程、互斥锁、条件变量与生产者消费者）
+- [2026-12-27-ipc-network-epoll](05-Linux/2026-12-27-ipc-network-epoll/README.md)（管道、FIFO、共享内存、TCP/UDP 与 epoll）
 
 ### 06-Development-Tools · 工程构建与开发工具
 
